@@ -11,6 +11,10 @@
 
 Cheng Zheng, Jiabing Zhou, Canzhong Ji. "Martial arts training as a psychological self-regulation intervention: an experimental study on emotional control, attention, and stress resilience." *Frontiers in Psychology* 2026; 17: 1787259 (published 2 March 2026). [doi:10.3389/fpsyg.2026.1787259](https://doi.org/10.3389/fpsyg.2026.1787259) · [Europe PMC](https://europepmc.org/article/PMC/PMC12989581).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The supplementary file `Table_1.xlsx` has one sheet per group (MA-SRT, CPEG, CG) with 22 rows each and the columns `ERQ`, `Attention_RT`, `PSS`, `CDRISC`, `EDA`, `Stroop_Interference`, each as `_Pre` and `_Post`. `table_1.csv` is a transcription of all 66 rows (with the sheet row number). The article's supplementary-material section only says "The Supplementary material for this article can be found online at:" a link; the workbook has no caption.
@@ -180,7 +184,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The author(s) declared that financial support was received for this work and/or its publication. This study was supported by Nanjing Normal University’s “Research on the Compilation and Study of Martial Arts Archives during the Republic of China,” grant number 22BTY085. The funder was not involved in the analysis and interpretation of data; writing manuscript; nor in the decision to submit the manuscript for publication."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
